@@ -6,7 +6,7 @@ This is the flow of the Budsie purchase process:
 1. User selects and image within your application and clicks a 'Create a Budsie' button (defined by you)
 1. You prepare order details object, which contains user email, image and filename (Also we can pass as separate parameters)
 1. You switch to the controller with UIWebView and pass order details object to it
-1. After switch, open the initial url: http://www.budsies.com/budsies/integration/index?acc=*[affilate_account_code]*
+1. After switch, open the initial url: http://www.budsies.com/budsie/integration/index?acc=*[affilate_account_code]*
 
     * Where [affilate_account_code] is your affiliate account code from the www.budsies.com, which will be used to track your referrals. You can get this code from your account page on the Budsies website (budsies.com/affiliates)
 
